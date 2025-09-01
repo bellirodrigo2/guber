@@ -1,0 +1,6 @@
+grpcAPI
+grpcAPI[pydantic]
+grpcAPI[example]
+mypy_protobuf
+pytest
+pytest-asyncio

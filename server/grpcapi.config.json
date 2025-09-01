@@ -1,0 +1,22 @@
+{
+  "proto_path": "proto",
+  "lib_path": "lib",
+  "compile_proto": {
+    "clean_services": true,
+    "overwrite": true,
+    "zipcompress": false,
+    "outdir": "dist"
+  },
+  "service_filter": {
+    "tags": {
+      "exclude": ["internal"]
+    },
+    "rule_logic": "AND"
+  },
+  "tls": {
+    "enabled": true,
+    "certificate": "certs/localhost.crt",
+    "key": "certs/localhost.key",
+    "ca": "certs/root.crt"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "host": "localhost",
+  "port": 50052,
+   "service_filter": {
+    "package": {
+      "include": ["ride"]
+    },
+    "rule_logic": "AND"
+  },
+  "tls": {
+    "enabled": true,
+    "certificate": "certs/localhost.crt",
+    "key": "certs/localhost.key",
+    "ca": "certs/root.crt"
+  },
+  "app_environ": {
+    "DATABASE_URL": "sqlite+aiosqlite:///./testride.db"
+  }
+}
